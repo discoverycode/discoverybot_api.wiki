@@ -11,5 +11,6 @@ This API provides an interface to control the camera mount angle and a way to co
     
     # Initialise the camera
     camera = Camera()
-    # Initialise the camera with a lock, this will throw an exception if another process has a lock on the camera
+    # Initialise the camera with a lock, this will throw an exception
+    # if another process has a lock on the camera
     camera = Camera(discovery_bot.LOCK)

@@ -4,12 +4,12 @@
 
 This provides a python interface to the server control software for the robot. This allows effective control of standard and continuous servos. It provides helper functions as a means to easily set the speed or angle of servos connected to the system.
  
-### Initialise the camera library
+### Create an instance of the servo class for control
 
     import discovery_bot
     
     # Initialise the camera
-    camera = Camera()
+    servo0 = discovery_bot.Servo(discovery_bot.pins.SERVO_0)
     # Initialise the camera with a lock, this will throw an exception
     # if another process has a lock on the camera
     camera = Camera(discovery_bot.LOCK)

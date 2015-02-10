@@ -15,7 +15,7 @@ http://images.discoverykit.org/DiscoveryBot/development/
 
 [Movement](https://github.com/discoverycode/discoverybot_api/wiki/Movement) - Control the discovery bots continuous servos.
 
-[Camera](#) - Control the camera servo and perform basic camera commands
+[Camera](https://github.com/discoverycode/discoverybot_api/wiki/Camera) - Control the camera servo and perform basic camera commands
 
 [Servo](#) - Generic servo control class
 

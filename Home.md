@@ -17,7 +17,7 @@ http://images.discoverykit.org/DiscoveryBot/development/
 
 [Camera](https://github.com/discoverycode/discoverybot_api/wiki/Camera) - Control the camera servo and perform basic camera commands
 
-[Servo](#) - Generic servo control class
+[Servo](https://github.com/discoverycode/discoverybot_api/wiki/Servo) - Generic servo control class
 
 [Ultrasound](#) - Ultrasound sensor helper
 

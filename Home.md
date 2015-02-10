@@ -13,14 +13,14 @@ http://images.discoverykit.org/DiscoveryBot/development/
 
 ## API Information
 
-[Movement](https://github.com/discoverycode/discovery_board_api/wiki/Movement) - Control the discovery bots continuous servos.
+[Movement](https://github.com/discoverycode/discoverybot_api/wiki/Movement) - Control the discovery bots continuous servos.
 
-[Camera](https://github.com/discoverycode/discovery_board_api/wiki/Movement) - Control the camera servo and perform basic camera commands
+[Camera](#) - Control the camera servo and perform basic camera commands
 
-[Servo](https://github.com/discoverycode/discovery_board_api/wiki/Movement) - Generic servo control class
+[Servo](#) - Generic servo control class
 
-[Ultrasound](https://github.com/discoverycode/discovery_board_api/wiki/Movement) - Ultrasound sensor helper
+[Ultrasound](#) - Ultrasound sensor helper
 
-[LineSensor](https://github.com/discoverycode/discovery_board_api/wiki/Movement) - Line following sensor helper
+[LineSensor](#) - Line following sensor helper
 
-[IO](https://github.com/discoverycode/discovery_board_api/wiki/Movement) - Discovery input and output helper
+[IO](#) - Discovery input and output helper

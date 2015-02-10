@@ -8,17 +8,16 @@ This provides a python interface to the server control software for the robot. T
 
     import discovery_bot
     
-    # Initialise the camera
+    # Initialise the servo port 0
     servo0 = discovery_bot.Servo(discovery_bot.pins.SERVO_0)
-    # Initialise the camera with a lock, this will throw an exception
-    # if another process has a lock on the camera
-    camera = Camera(discovery_bot.LOCK)
+    servo0.set_normalized_speed(100)  # Used to set a speed for continuous servos
+    servo0.set_normalized_angle(90)   # Used to set an angle for regular servos
 
-### Using the API
-The capture function will only work if you have a lock on the camera. If another process is using the camera you will not gain a lock and the function will fail. The function will now throw an exception but rather return false. If you need the program to throw an exception if you fail to gain a camera lock you can do this while creating an instance of the class.
+### Pins
+Constants are provided in the pins module in the API so there is no need to know GPIO numbers.
 
-    camera.angle(20) # Set the angle of the camera in degrees (between 0-120)
+    discovery_bot.pins.SERVO_0  # Same as discovery_bot.pins.SERVO_MOTOR_LEFT
+    discovery_bot.pins.SERVO_1
+    discovery_bot.pins.SERVO_2
+    discovery_bot.pins.SERVO_3  # Same as discovery_bot.pins.SERVO_MOTOR_RIGHT
 
-    camera.capture() # Capture image with the camera
-
-    camera.capture(20) # Capture 20 seconds of video

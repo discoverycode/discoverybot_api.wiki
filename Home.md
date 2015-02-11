@@ -19,7 +19,7 @@ http://images.discoverykit.org/DiscoveryBot/development/
 
 [Servo](https://github.com/discoverycode/discoverybot_api/wiki/Servo) - Generic servo control class
 
-[Ultrasound](#) - Ultrasound sensor helper
+[Ultrasound](https://github.com/discoverycode/discoverybot_api/wiki/Ultrasound) - Ultrasound sensor helper
 
 [LineSensor](#) - Line following sensor helper
 
